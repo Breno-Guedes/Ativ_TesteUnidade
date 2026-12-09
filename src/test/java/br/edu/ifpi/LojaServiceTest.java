@@ -118,6 +118,18 @@ class LojaServiceTest {
     }
 
     @Test
+    void noLimiteDeTrezentosReaisFreteEGratuitoParaClienteComum() {
+        // Arrange
+        double valor = 300.0;
+
+        // Act
+        double resultado = loja.calcularFrete(valor, false);
+
+        // Assert
+        assertEquals(0.0, resultado, 0.0001);
+    }
+
+    @Test
     void acimaDoLimiteFreteEGratuitoParaClienteComum() {
         // Arrange
         double valor = 300.01;

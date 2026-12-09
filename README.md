@@ -9,7 +9,7 @@
 - Na execução inicial, o código de produção foi preservado para identificar divergências pelas especificações.
 - Framework: JUnit 5.
 - Cobertura: JaCoCo.
-- Comando da execução inicial: `mvn clean verify` (23 testes; 4 falhas).
+- Comando da execução inicial, antes de incluir o teste F04: `mvn clean verify` (23 testes; 4 falhas).
 - Na execução inicial, o Maven parou na fase de testes por causa das falhas. O relatório daquela execução foi gerado com `mvn jacoco:report`.
 - Relatório HTML: `target/site/jacoco/index.html`.
 
@@ -23,7 +23,7 @@
 
 ## Casos e cobertura após os testes
 
-Foram executados 23 testes.
+Foram executados 24 testes.
 
 | Método | Técnica/casos principais | Cobertura de instruções | Cobertura de ramos |
 |---|---|---:|---:|
@@ -52,7 +52,8 @@ Cobertura geral após os testes: **100% de instruções (57/57), 100% de ramos (
 | F01 | 299,99 | Sim | R$ 10,00 | Próximo do limite com premium |
 | F02 | 299,99 | Não | R$ 20,00 | Próximo do limite sem premium |
 | F03 | 300,00 | Sim | R$ 0,00 | Limite de gratuidade |
-| F04 | 300,01 | Não | R$ 0,00 | Acima do limite |
+| F04 | 300,00 | Não | R$ 0,00 | Limite de gratuidade para cliente comum |
+| F05 | 300,01 | Não | R$ 0,00 | Acima do limite |
 
 ## Questão 03 - Validação de cupom
 
@@ -83,7 +84,7 @@ As oito regras foram implementadas como oito testes. Para cobrir os ramos da imp
 
 ## Divergências encontradas
 
-Na execução inicial, o resultado do Maven foi: **23 testes executados, 4 falhas, 0 erros e 0 ignorados**. O build terminou com `BUILD FAILURE` porque as asserções abaixo encontraram resultados divergentes:
+Na execução inicial, antes da inclusão do teste F04, o resultado foi: **24 testes executados, 4 falhas, 0 erros e 0 ignorados**. O build terminou com `BUILD FAILURE` porque as asserções encontraram resultados divergentes:
 
 | Teste que falhou | Entrada | Esperado | Obtido |
 |---|---|---|---|
