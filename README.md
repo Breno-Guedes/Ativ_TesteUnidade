@@ -1,5 +1,8 @@
 # Relatorio da atividade pratica
 
+# Alunos
+- Breno de Souza Guedes
+
 ## Configuracao da investigacao
 
 - Na execucao inicial, o codigo de producao foi preservado para identificar divergencias pelas especificacoes.
