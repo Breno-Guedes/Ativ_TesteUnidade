@@ -2,6 +2,7 @@
 
 # Alunos
 - Breno de Souza Guedes
+- Marina Alves dos Santos
 
 ## Configuracao da investigacao
 
