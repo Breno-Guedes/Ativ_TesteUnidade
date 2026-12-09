@@ -9,7 +9,6 @@
 - Na execução inicial, o código de produção foi preservado para identificar divergências pelas especificações.
 - Framework: JUnit 5.
 - Cobertura: JaCoCo.
-- Comando da execução inicial, antes de incluir o teste F04: `mvn clean verify` (23 testes; 4 falhas).
 - Na execução inicial, o Maven parou na fase de testes por causa das falhas. O relatório daquela execução foi gerado com `mvn jacoco:report`.
 - Relatório HTML: `target/site/jacoco/index.html`.
 
